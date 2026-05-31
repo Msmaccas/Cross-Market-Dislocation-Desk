@@ -1,0 +1,25 @@
+{
+  "pairId": "basis_distortion",
+  "instrumentA": {
+    "symbol": "INDEX_FUT",
+    "prices": [
+      { "timestamp": "2026-05-28T21:00:00Z", "price": 1000, "volume": 2000 },
+      { "timestamp": "2026-05-28T21:30:00Z", "price": 1001, "volume": 2100 },
+      { "timestamp": "2026-05-28T22:00:00Z", "price": 1002, "volume": 2200 },
+      { "timestamp": "2026-05-28T22:30:00Z", "price": 1003, "volume": 2300 },
+      { "timestamp": "2026-05-28T23:00:00Z", "price": 1010, "volume": 2400 }
+    ],
+    "lastUpdate": "2026-05-28T23:00:00Z"
+  },
+  "instrumentB": {
+    "symbol": "INDEX_CASH",
+    "prices": [
+      { "timestamp": "2026-05-29T05:00:00Z", "price": 995, "volume": 1500 },
+      { "timestamp": "2026-05-29T05:30:00Z", "price": 996, "volume": 1600 },
+      { "timestamp": "2026-05-29T06:00:00Z", "price": 997, "volume": 1700 },
+      { "timestamp": "2026-05-29T06:30:00Z", "price": 998, "volume": 1800 },
+      { "timestamp": "2026-05-29T07:00:00Z", "price": 999, "volume": 1900 }
+    ],
+    "lastUpdate": "2026-05-29T07:00:00Z"
+  }
+}

@@ -1,0 +1,61 @@
+[
+  {
+    "id": "dual_listing-2026-05-31T06:29:26.764Z",
+    "pairId": "dual_listing",
+    "classification": "REAL",
+    "severity": 0.9999999999999997,
+    "metric": 0.15999999999999992,
+    "threshold": 0.15999999999999998,
+    "evidence": [
+      "Computed fairness band with base ratio 1.0400 and tolerance 15.38% using 5 data points.",
+      "Average volume ratio (A/B) is 1.29.",
+      "Last update difference between instruments is 0.00 hours.",
+      "Latest price ratio (A/B) is 1.2000.",
+      "Deviation from base ratio is 0.1600 with threshold ±0.1600; severity 1.00.",
+      "Severity below threshold; deviation is within normal range."
+    ],
+    "confidence": 1,
+    "state": "OK",
+    "timestamp": "2026-05-31T06:29:26.764Z"
+  },
+  {
+    "id": "etf_leader-2026-05-31T06:29:26.764Z",
+    "pairId": "etf_leader",
+    "classification": "MICROSTRUCTURE",
+    "severity": 0.6452390182753174,
+    "metric": 0.006629873964546951,
+    "threshold": 0.010275066722201921,
+    "evidence": [
+      "Computed fairness band with base ratio 1.0275 and tolerance 1.00% using 5 data points.",
+      "Average volume ratio (A/B) is 7.54.",
+      "Detected significant volume asymmetry which could indicate microstructure distortions.",
+      "Last update difference between instruments is 0.00 hours.",
+      "Latest price ratio (A/B) is 1.0341.",
+      "Deviation from base ratio is 0.0066 with threshold ±0.0103; severity 0.65.",
+      "Microstructure asymmetry flagged; deviation may not reflect true value."
+    ],
+    "confidence": 0.6,
+    "state": "OK",
+    "timestamp": "2026-05-31T06:29:26.764Z"
+  },
+  {
+    "id": "basis_distortion-2026-05-31T06:29:26.766Z",
+    "pairId": "basis_distortion",
+    "classification": "INCOMPARABLE",
+    "severity": 0.4765133293365004,
+    "metric": 0.004794754583826277,
+    "threshold": 0.01006216256427185,
+    "evidence": [
+      "Computed fairness band with base ratio 1.0062 and tolerance 1.00% using 5 data points.",
+      "Average volume ratio (A/B) is 1.29.",
+      "Last update difference between instruments is 8.00 hours.",
+      "Detected significant staleness or time‑zone mismatch; data comparability is reduced.",
+      "Latest price ratio (A/B) is 1.0110.",
+      "Deviation from base ratio is 0.0048 with threshold ±0.0101; severity 0.48.",
+      "Staleness flagged by time‑zone analyst; instruments are not comparable."
+    ],
+    "confidence": 0.5,
+    "state": "OK",
+    "timestamp": "2026-05-31T06:29:26.766Z"
+  }
+]

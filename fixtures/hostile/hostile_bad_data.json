@@ -1,0 +1,17 @@
+{
+  "instrumentA": {
+    "symbol": "TESTA",
+    "prices": [
+      { "timestamp": "2026-05-31T00:00:00Z", "price": -10 },
+      { "timestamp": "invalid-date", "price": 100 }
+    ],
+    "lastUpdate": "not-a-date"
+  },
+  "instrumentB": {
+    "symbol": "TESTB",
+    "prices": [
+      { "timestamp": "2026-05-31T00:00:00Z", "price": 0 }
+    ],
+    "lastUpdate": "2026-05-31T00:00:00Z"
+  }
+}

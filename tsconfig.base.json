@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "target": "ES2019",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "types": ["node"],
+    "baseUrl": ".",
+    "paths": {
+      "@dislocation/core": ["packages/core/src"],
+      "@dislocation/data": ["packages/data/src"],
+      "@dislocation/providers": ["packages/providers/src"],
+      "@dislocation/agents": ["packages/agents/src"],
+      "@dislocation/workflows": ["packages/workflows/src"],
+      "@dislocation/reports": ["packages/reports/src"],
+      "@dislocation/server": ["packages/server/src"],
+      "@dislocation/worker": ["packages/worker/src"]
+    }
+  }
+}

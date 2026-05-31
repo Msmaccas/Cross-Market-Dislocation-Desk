@@ -1,0 +1,25 @@
+{
+  "pairId": "etf_leader",
+  "instrumentA": {
+    "symbol": "SECTORETF",
+    "prices": [
+      { "timestamp": "2026-05-29T09:30:00Z", "price": 50, "volume": 5000 },
+      { "timestamp": "2026-05-29T09:31:00Z", "price": 50.5, "volume": 5200 },
+      { "timestamp": "2026-05-29T09:32:00Z", "price": 50.8, "volume": 5300 },
+      { "timestamp": "2026-05-29T09:33:00Z", "price": 51, "volume": 5400 },
+      { "timestamp": "2026-05-29T09:34:00Z", "price": 51.5, "volume": 5500 }
+    ],
+    "lastUpdate": "2026-05-29T09:34:00Z"
+  },
+  "instrumentB": {
+    "symbol": "LEADER",
+    "prices": [
+      { "timestamp": "2026-05-29T09:30:00Z", "price": 49, "volume": 800 },
+      { "timestamp": "2026-05-29T09:31:00Z", "price": 49.2, "volume": 750 },
+      { "timestamp": "2026-05-29T09:32:00Z", "price": 49.4, "volume": 700 },
+      { "timestamp": "2026-05-29T09:33:00Z", "price": 49.6, "volume": 650 },
+      { "timestamp": "2026-05-29T09:34:00Z", "price": 49.8, "volume": 600 }
+    ],
+    "lastUpdate": "2026-05-29T09:34:00Z"
+  }
+}
